@@ -1,0 +1,31 @@
+# Format: from_index;to_index;mode;time_in_min;fare_in_rs
+
+# Direct Routes
+0;1;Bus;40;25.0        # Koramangala <-> Whitefield
+0;8;Metro;15;20.0      # Koramangala <-> Indiranagar
+1;8;Bus;20;15.0        # Whitefield <-> Indiranagar
+0;3;Auto;10;30.0       # Koramangala <-> JP Nagar
+3;1;Bus;35;20.0        # JP Nagar <-> Whitefield
+
+# Indirect Route (Koramangala → Indiranagar → Whitefield)
+8;1;Bus;20;15.0        # already present
+
+# Indirect Route (Koramangala → JP Nagar → Whitefield)
+# already present
+
+# More direct and indirect paths
+2;3;Bus;10;10.0        # Banashankari <-> JP Nagar
+3;4;Metro;20;15.0      # JP Nagar <-> Majestic
+4;5;Bus;10;10.0        # Majestic <-> Malleshwaram
+0;2;Bus;15;10.0        # Koramangala <-> Banashankari
+2;4;Auto;25;30.0       # Banashankari <-> Majestic
+
+# Indirect: Koramangala → Banashankari → Majestic → Whitefield
+4;1;Metro;30;25.0      # Majestic <-> Whitefield
+
+# Extra routes for variety
+0;7;Auto;12;20.0       # Koramangala <-> HSR
+7;8;Bus;10;10.0        # HSR <-> Indiranagar
+6;1;Metro;18;15.0      # Krishnarajapura <-> Whitefield
+6;8;Bus;15;10.0        # Krishnarajapura <-> Indiranagar
+5;1;Bus;25;20.0        # Malleshwaram <-> Whitefield
